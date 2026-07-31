@@ -4,16 +4,16 @@
 ## Layout
 
 ```
-code
-| - data_intake.py        Helper functions to extract data from the AWP and other instruments
-| - edge_detection.py     Algorithm to detect edges in the quantified turbulence
-| - turbulence.py         Algorithm to quantify turbulence
-| - turbulent_pblh.ipynb  ** MAIN NOTEBOOK ** Goes through the algorithm from data processing to analysis
-| - visualization.py      More helper functions to make plotting easier
-data
-                          Location where data files should go
-figures
-                          TBD
+/code
+  | - data_intake.py        Helper functions to extract data from the AWP and other instruments
+  | - edge_detection.py     Algorithm to detect edges in the quantified turbulence
+  | - turbulence.py         Algorithm to quantify turbulence
+  | - turbulent_pblh.ipynb  ** MAIN NOTEBOOK ** Goes through the algorithm from data processing to analysis
+  | - visualization.py      More helper functions to make plotting easier
+/data
+  |                         Location where data files should go
+/figures
+  |                         TBD
 ```
 
 ## Abstract
