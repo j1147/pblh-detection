@@ -151,6 +151,12 @@ def process_column_wct(column, previous_height=None, idx=-1):
     
     try: 
         if previous_height is not None:
+            # Various ways of weighting nearby peaks
+            # This helps to decide the 'best' height if there is a really large jump between two consecutive points in the data
+            # example: at 10:33:01 am the height is 1.2km but then at 10:33:11 am the algorithm has to choose between 1km and 4.6km, which one is more reasonable?
+            # Needs some fine tuning, currently just uses some random methods I made up
+            # Main idea: return peak with the heighest weighting, where the weighting is controlled by distance from the previous height + factors in what is realistic
+
             # Peak weighting (inverse distance)
             #peak_weights = wct_column[peak_indexes]/(abs(peak_altitudes - previous_height) + 0.001)
 
