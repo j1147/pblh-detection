@@ -5,9 +5,9 @@ def calculate_tke(wind_u, wind_v, wind_w):
     # Vertical velocity (positve = up)
 
     # TKE calculation
-    wind_u = wind_u - wind_u.rolling(Time=80, min_periods=1).mean()
-    wind_v = wind_v - wind_v.rolling(Time=80, min_periods=1).mean()
-    wind_w = wind_w - wind_w.rolling(Time=80, min_periods=1).mean()
+    wind_u = wind_u - wind_u.rolling(Time=40, min_periods=1).mean()
+    wind_v = wind_v - wind_v.rolling(Time=40, min_periods=1).mean()
+    wind_w = wind_w - wind_w.rolling(Time=40, min_periods=1).mean()
     TKE = 0.5 * (wind_u ** 2 + wind_v ** 2 + wind_w ** 2)
 
     return TKE
