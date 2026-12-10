@@ -12,8 +12,6 @@
   | - visualization.py      More helper functions to make plotting easier
 /data
   |                         Location where data files should go
-/figures
-  |                         TBD
 ```
 
 ## Abstract
